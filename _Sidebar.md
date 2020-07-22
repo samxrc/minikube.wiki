@@ -1,3 +1,3 @@
-- [01_Docker_Installation] (https://github.com/samxrc/minikube/blob/master/01_Docker_Installation.md.md)
+- [01_Docker_Installation] (01_Docker_Installation.md.md)
 - [Foo](foo)
 - [Bar](bar)
